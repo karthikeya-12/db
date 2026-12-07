@@ -57,4 +57,4 @@ async def create_user(req: PostModel, db: Session = Depends(get_db)):
 if __name__ == "__main__":
     import uvicorn
 
-    uvicorn.run("main:app", host="localhost", port=8012)
+    uvicorn.run(app, host="localhost", port=8012)
